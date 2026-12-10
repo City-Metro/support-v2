@@ -1,4 +1,4 @@
-/* Shows whether the Support Center phone line is open right now (Pacific time). */
+/* Shows whether the Support Center phone line is open right now (Pacific time). */ 
 (function(){
   var els=document.querySelectorAll("[data-hours]");
   if(!els.length)return;
