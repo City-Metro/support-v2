@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#ffffff">
+<title>Directory – City Metro Transit Help Center</title><link rel="stylesheet" href="styles.css"></head><body>
+<header><div class="bar"><a class="logo" href="index.html" aria-label="City Metro Transit Help Center home"><img src="https://alerts.citymetro.xyz/logo.png" alt="City Metro"><span>Support Center</span></a>
+<button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
+<nav id="site-nav" aria-label="Main"><a class="btn" href="index.html">Home</a><a class="btn" href="faq.html">FAQ</a><a class="btn on" aria-current="page" href="directory.html">Directory</a><a class="btn" href="contact.html">Contact</a></nav></div></header>
+<main>
+<section class="hero compact">
+<h1>Directory</h1>
+<p class="lead">City Metro websites and services.</p>
+<div class="route" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+</section>
+<div class="filter"><input id="q" type="search" placeholder="Filter directory" aria-label="Filter directory"></div>
+<div class="list" id="dir">
+<div class="item"><span class="ic" aria-hidden="true">🚇</span><h3>City Metro</h3><p>The main City Metro website.</p><a class="btn" href="https://citymetro.xyz">citymetro.xyz</a></div>
+<div class="item"><span class="ic" aria-hidden="true">🛡️</span><h3>Police</h3><p>City Metro Police.</p><a class="btn" href="https://police.citymetro.xyz">police.citymetro.xyz</a></div>
+<div class="item"><span class="ic" aria-hidden="true">🚨</span><h3>Alerts</h3><p>Live delays, closures and planned work.</p><a class="btn" href="https://alerts.citymetro.xyz">alerts.citymetro.xyz</a></div>
+<div class="item"><span class="ic" aria-hidden="true">🗺️</span><h3>Trip Planning and Live Arrivals</h3><p>Plan a trip and see live arrival times.</p><a class="btn" href="https://trip-planner.citymetro.xyz">trip-planner.citymetro.xyz</a></div>
+<div class="item"><span class="ic" aria-hidden="true">🎟️</span><h3>MyBrickPass</h3><p>Manage your myBrickPass card online.</p><a class="btn" href="https://mybrickpass.citymetro.xyz">mybrickpass.citymetro.xyz</a></div>
+<div class="item"><span class="ic" aria-hidden="true">🏢</span><h3>Corporate</h3><p>About City Metro, leadership and company news.</p><a class="btn" href="https://citymetro.xyz/company">citymetro.xyz/company</a></div>
+<div class="item"><span class="ic" aria-hidden="true">📶</span><h3>Web Status</h3><p>Check whether City Metro websites and online services are up.</p><a class="btn" href="https://status.citymetro.xyz">status.citymetro.xyz</a></div>
+<div class="item"><span class="ic" aria-hidden="true">🚉</span><h3>Union Station</h3><p>Information about Union Station.</p><a class="btn" href="https://unionstation.citymetro.xyz">unionstation.citymetro.xyz</a></div>
+<div class="item"><span class="ic" aria-hidden="true">🔐</span><h3>City Metro Account</h3><p>Single sign-on for City Metro services.</p><a class="btn" href="https://auth.citymetro.xyz">auth.citymetro.xyz</a></div>
+<div class="item"><span class="ic" aria-hidden="true">🎧</span><h3>Support Center</h3><p>Phone and email help. See hours on the contact page.</p><a class="btn" href="contact.html">Contact us</a></div>
+</div>
+<div class="empty hide" id="empty"><h2>Nothing matches</h2><p>Try another word, or <a href="contact.html">contact the Support Center</a> and we'll point you the right way.</p></div>
+<script>
+var q=document.getElementById("q"),c=[].slice.call(document.querySelectorAll("#dir .item"));
+q.addEventListener("input",function(){var v=q.value.toLowerCase();var n=0;c.forEach(function(d){var hit=!v||d.textContent.toLowerCase().indexOf(v)>-1;d.classList.toggle("hide",!hit);if(hit)n++});document.getElementById("empty").classList.toggle("hide",n>0)});
+</script>
+</main><footer>
+<nav class="foot-links" aria-label="Helpful links"><a href="https://trip-planner.citymetro.xyz">Trip planner</a><a href="https://alerts.citymetro.xyz">Service alerts</a><a href="https://mybrickpass.citymetro.xyz">MyBrickPass</a><a href="https://status.citymetro.xyz">Web status</a><a href="contact.html">Contact</a></nav>
+<p>City Metro Transit · Help Center<br>City Metro Support is for pretend purposes only. In an emergency, dial 911.</p>
+</footer><script src="menu.js"></script><script src="bot.js"></script></body></html>
